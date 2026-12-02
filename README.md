@@ -1,6 +1,6 @@
 # 🌿 Plant Disease Classifier
 
-A deep learning web application that detects **plant diseases** from leaf images using a **Convolutional Neural Network (CNN)** trained on the [PlantVillage Dataset](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset). Built with TensorFlow and Streamlit.
+A deep learning web application that detects **plant diseases** from leaf images using a **Convolutional Neural Network (CNN)** trained on the [PlantVillage Dataset](https://rohannp02y.github.io). Built with TensorFlow and Streamlit.
 
 ---
 
@@ -14,7 +14,7 @@ A deep learning web application that detects **plant diseases** from leaf images
 ## 📥 Download Trained Model
 The model file is too large for GitHub. Download it here:
 
-👉 [Download plant_disease_prediction.h5](https://drive.google.com/file/d/1BELKvWfR8-WqumPknQq1CZPdITHJNiIk/view?usp=drive_link)
+👉 [Download plant_disease_prediction.h5](https://rohannp02y.github.io)
 
 After downloading, place the file in the root project folder:
 
@@ -72,7 +72,7 @@ The CNN model was trained on the PlantVillage dataset using color leaf images:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/plant-disease-classifier.git
+git clone https://rohannp02y.github.io
 cd plant-disease-classifier
 ```
 
@@ -125,7 +125,7 @@ The app will open in your browser at `http://localhost:8501`
 - 87,000+ color images of healthy and diseased plant leaves  
 - 38 classes across 14 crop species  
 - License: CC-BY-NC-SA-4.0  
-- [Kaggle Dataset →](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset)
+- [Kaggle Dataset →](https://rohannp02y.github.io)
 
 ---
 
@@ -144,4 +144,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Your Name**  
-- GitHub: (https://github.com/rohannp02y)
+- GitHub: (https://rohannp02y.github.io)
